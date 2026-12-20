@@ -1,97 +1,126 @@
 [
   {
     "channel": "CNBC-TV18",
-    "position": 3,
+    "position": 9,
     "title": "Vatican LIVE: Pope Leo Presides Over Holy Mass at St. Peter's Basilica | Christmas Mass 2026 | N18G",
     "url": "https://www.youtube.com/watch?v=zL29mx8iI7s",
     "thumbnail_url": "https://i.ytimg.com/vi/zL29mx8iI7s/hq720.jpg?v=6b0bdf9f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCfSFyskQm0vepCq97H-z5_lcHsBg",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "191 watching"
+      "959 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "191 watching",
+    "viewer_count_text": "959 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:54+00:00",
+    "collected_at_iso": "2026-12-20T11:36:35+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 191,
+    "viewer_count": 959,
     "waiting_count": null,
-    "recency_signal": "191 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:54+00:00",
+    "recency_signal": "959 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:54+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "CNBC-TV18",
-    "position": 1,
+    "position": 7,
     "title": "🔴Philippines Senate LIVE: FINAL VERDICT Impeachment Trial of Sara Duterte - DAY 51, Dec 20th | N18G",
     "url": "https://www.youtube.com/watch?v=s4v14GX8B-4",
     "thumbnail_url": "https://i.ytimg.com/vi/s4v14GX8B-4/hq720.jpg?v=6b23abbd&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1taLkhWnhH5mr1uyB5N2HAMRTAg",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "41 watching"
+      "44 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "41 watching",
+    "viewer_count_text": "44 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:54+00:00",
+    "collected_at_iso": "2026-12-20T11:36:35+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 41,
+    "viewer_count": 44,
     "waiting_count": null,
-    "recency_signal": "41 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:54+00:00",
+    "recency_signal": "44 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:54+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "CNBC-TV18",
-    "position": 5,
+    "position": 11,
     "title": "CNBC TV18 24x7 LIVE: Stock Market LIVE | Share Markets Updates | Nifty & Sensex | Business News LIVE",
     "url": "https://www.youtube.com/watch?v=1_Ih0JYmkjI",
     "thumbnail_url": "https://i.ytimg.com/vi/1_Ih0JYmkjI/hq720.jpg?v=6b141038&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoq2E2FqirFzieXbH8_6tA0igN4w",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "23 watching"
+      "13 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "23 watching",
+    "viewer_count_text": "13 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:54+00:00",
+    "collected_at_iso": "2026-12-20T11:36:35+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 23,
+    "viewer_count": 13,
     "waiting_count": null,
-    "recency_signal": "23 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:54+00:00",
+    "recency_signal": "13 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:54+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
-    "channel": "Moneycontrol",
+    "channel": "CNBC-TV18",
     "position": 1,
-    "title": "PARLIAMENT WINTER SESSION ALL-PARTY Meeting LIVE: What Are NDA & INDIA Bloc's Demands?",
-    "url": "https://www.youtube.com/watch?v=lbsFyZsCMww",
-    "thumbnail_url": "https://i.ytimg.com/vi/lbsFyZsCMww/hq720.jpg?v=6b2767f1&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnsKBobg83hlfaNt1Q0y_ajSv48w",
+    "title": "LIVE: Hezbollah Supporters Take To Streets In Beirut Amid Tensions With Lebanese Government | N18G",
+    "url": "https://www.youtube.com/watch?v=cmZwm8YFTB4",
+    "thumbnail_url": "https://i.ytimg.com/vi/cmZwm8YFTB4/hq720.jpg?v=6b27a165&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXE0Y4K3Ealr724fW7qKifFYYbnw",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "10 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "10 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:35+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
+    "status": "live",
+    "viewer_count": 10,
+    "waiting_count": null,
+    "recency_signal": "10 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "CNBC-TV18",
+    "position": 3,
+    "title": "WATCH LIVE: Anti-Government Protests Sweep Tel Aviv, Police Clash With Demonstrators | Netanyahu",
+    "url": "https://www.youtube.com/watch?v=IDTxpV9sRDY",
+    "thumbnail_url": "https://i.ytimg.com/vi/IDTxpV9sRDY/hq720.jpg?v=6b27a926&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrxZCur8db19tStNpcIMKCiZkxUA",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
       "9 watching"
@@ -102,45 +131,132 @@
     "viewer_count_text": "9 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
+    "collected_at_iso": "2026-12-20T11:36:35+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
     "viewer_count": 9,
     "waiting_count": null,
     "recency_signal": "9 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "CNBC-TV18",
+    "position": 5,
+    "title": "Israel Protest LIVE: Netanyahu Supporters Rally Against PM Gadi Eisenkot's Government | N18G",
+    "url": "https://www.youtube.com/watch?v=d-j7eIh9gSg",
+    "thumbnail_url": "https://i.ytimg.com/vi/d-j7eIh9gSg/hq720.jpg?v=6b277f0d&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCB3JfZB6Vhu0E3UdWJL6PIxFyynA",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "1 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "1 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:35+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
+    "status": "live",
+    "viewer_count": 1,
+    "waiting_count": null,
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Moneycontrol",
+    "position": 1,
+    "title": "NETANYAHU VS EISENKOT TURNS VIOLENT: Thousands of Netanyahu Supporters Hit the Streets of Tel Aviv",
+    "url": "https://www.youtube.com/watch?v=8nUFm1-LoUI",
+    "thumbnail_url": "https://i.ytimg.com/vi/8nUFm1-LoUI/hq720.jpg?v=6b27bd8c&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBECc8SphwUQqUt_AKtdiUngfwg3Q",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "26 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "26 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:35+00:00",
+    "source_page": "https://www.youtube.com/@moneycontrol/streams",
+    "status": "live",
+    "viewer_count": 26,
+    "waiting_count": null,
+    "recency_signal": "26 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "Moneycontrol",
     "position": 3,
-    "title": "'YOU'RE JUST THE HOSTESS', Lutnick Faces Senate Fury Over NVIDIA Chips Reaching China | N18G",
-    "url": "https://www.youtube.com/watch?v=E38KYcMz3Tc",
-    "thumbnail_url": "https://i.ytimg.com/vi/E38KYcMz3Tc/hq720.jpg?v=6b267656&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCN1XABPi_0oSReav6sqzeVu5bkBQ",
+    "title": "FRANCE PROTEST LIVE: Macron Faces Biggest Revolt Yet! Paris Erupts Ahead of Christmas | Live Updates",
+    "url": "https://www.youtube.com/watch?v=TI03huEF2Yo",
+    "thumbnail_url": "https://i.ytimg.com/vi/TI03huEF2Yo/hq720.jpg?v=6b27a432&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUouPh3FwqXIfkA54cmdiVGXPcsg",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "2 watching"
+      "9 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "2 watching",
+    "viewer_count_text": "9 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
+    "collected_at_iso": "2026-12-20T11:36:35+00:00",
     "source_page": "https://www.youtube.com/@moneycontrol/streams",
     "status": "live",
-    "viewer_count": 2,
+    "viewer_count": 9,
     "waiting_count": null,
-    "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "recency_signal": "9 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Moneycontrol",
+    "position": 5,
+    "title": "PM MODI LIVE: VIDEO Address at Mathru Shakthige Abhivandhane Rally in Bengaluru, Karnataka | N18G",
+    "url": "https://www.youtube.com/watch?v=XKrvm0rycJ8",
+    "thumbnail_url": "https://i.ytimg.com/vi/XKrvm0rycJ8/hq720.jpg?v=6b278118&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDVlg6WwmEg2RpKnQZCW2_9-NG28A",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "1 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "1 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:35+00:00",
+    "source_page": "https://www.youtube.com/@moneycontrol/streams",
+    "status": "live",
+    "viewer_count": 1,
+    "waiting_count": null,
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:35+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -152,82 +268,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/o6YUO4tbA5k/hq720.jpg?v=6b16a5cd&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZOCfzS6bU3e781S2obq0e4i3jQQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "16 watching"
+      "35 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "16 watching",
+    "viewer_count_text": "35 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
-    "viewer_count": 16,
+    "viewer_count": 35,
     "waiting_count": null,
-    "recency_signal": "16 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "recency_signal": "35 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 9,
-    "title": "‘Spike protein was designed to kill…': McCullough's chilling COVID vax claim stuns Allison Inquiry",
-    "url": "https://www.youtube.com/watch?v=C8wD-FnTOus",
-    "thumbnail_url": "https://i.ytimg.com/vi/C8wD-FnTOus/hq720.jpg?v=6b229184&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8CMCI8Sb0o7djDllvkJceR7hyPA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "9 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "9 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 9,
-    "waiting_count": null,
-    "recency_signal": "9 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 11,
-    "title": "LIVE | ‘Who was behind COVID?’: Dr. McCullough, Sen. Johnson raise explosive questions",
-    "url": "https://www.youtube.com/watch?v=5-PkpG0W54I",
-    "thumbnail_url": "https://i.ytimg.com/vi/5-PkpG0W54I/hq720.jpg?v=6b21a465&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQuuqD4PzeDifyx3SpkoCfWeOnNA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "9 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "9 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 9,
-    "waiting_count": null,
-    "recency_signal": "9 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -239,24 +297,53 @@
     "thumbnail_url": "https://i.ytimg.com/vi/j2UkU8WGdTw/hq720.jpg?v=6b26b2ce&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZaEv9OFfdRGr71rxHL-kJusDoXQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "7 watching"
+      "5 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "7 watching",
+    "viewer_count_text": "5 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
-    "viewer_count": 7,
+    "viewer_count": 5,
     "waiting_count": null,
-    "recency_signal": "7 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "recency_signal": "5 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 11,
+    "title": "LIVE | ‘Who was behind COVID?’: Dr. McCullough, Sen. Johnson raise explosive questions",
+    "url": "https://www.youtube.com/watch?v=5-PkpG0W54I",
+    "thumbnail_url": "https://i.ytimg.com/vi/5-PkpG0W54I/hq720.jpg?v=6b21a465&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQuuqD4PzeDifyx3SpkoCfWeOnNA",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "5 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "5 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 5,
+    "waiting_count": null,
+    "recency_signal": "5 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -268,24 +355,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/EFN1w0134zQ/hq720.jpg?v=6b26814f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEwshr6epgsgjpRg2Q1F5gL90HAQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "3 watching"
+      "4 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "3 watching",
+    "viewer_count_text": "4 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
-    "viewer_count": 3,
+    "viewer_count": 4,
     "waiting_count": null,
-    "recency_signal": "3 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "recency_signal": "4 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -297,6 +384,35 @@
     "thumbnail_url": "https://i.ytimg.com/vi/gqAu15cQyYM/hq720.jpg?v=6b26872b&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBUJOAKlsNuQJnKTQhcAxAgUOwzA",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
+      "3 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "3 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 3,
+    "waiting_count": null,
+    "recency_signal": "3 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 9,
+    "title": "‘Spike protein was designed to kill…': McCullough's chilling COVID vax claim stuns Allison Inquiry",
+    "url": "https://www.youtube.com/watch?v=C8wD-FnTOus",
+    "thumbnail_url": "https://i.ytimg.com/vi/C8wD-FnTOus/hq720.jpg?v=6b229184&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8CMCI8Sb0o7djDllvkJceR7hyPA",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
       "2 watching"
     ],
     "overlay_texts": [
@@ -305,16 +421,16 @@
     "viewer_count_text": "2 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
     "viewer_count": 2,
     "waiting_count": null,
     "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -332,16 +448,16 @@
     "viewer_count_text": "1 watching now",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
     "viewer_count": 1,
     "waiting_count": null,
     "recency_signal": "1 watching now | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "watch_page",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -353,227 +469,314 @@
     "thumbnail_url": "https://i.ytimg.com/vi/KQp-e_XQnDE/hq720.jpg?v=69c6a8cc&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQr6d_KsRb6PCTNa99EA2WD_mBTw",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "74 watching"
+      "84 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "74 watching",
+    "viewer_count_text": "84 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
     "source_page": "https://www.youtube.com/@YahooFinance/streams",
     "status": "live",
-    "viewer_count": 74,
+    "viewer_count": 84,
     "waiting_count": null,
-    "recency_signal": "74 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "recency_signal": "84 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "Zee Business",
-    "position": 11,
-    "title": "Zee Business Live | Anil Singhvi | Share Market Live Updates | Stock Market News",
-    "url": "https://www.youtube.com/watch?v=qZd59jb_17o",
-    "thumbnail_url": "https://i.ytimg.com/vi/qZd59jb_17o/hq720.jpg?v=6adeac25&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3f-RMrL6pAORIslTR1J9XM131Jg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "106 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "106 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 106,
-    "waiting_count": null,
-    "recency_signal": "106 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 9,
+    "position": 15,
     "title": "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz",
     "url": "https://www.youtube.com/watch?v=VOBXeOc9cJU",
     "thumbnail_url": "https://i.ytimg.com/vi/VOBXeOc9cJU/hq720.jpg?v=6b2482d5&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDEnpTmm3fQFVCMYh-qN_HWtlr5tg",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "97 watching"
+      "62 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "97 watching",
+    "viewer_count_text": "62 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
-    "viewer_count": 97,
+    "viewer_count": 62,
     "waiting_count": null,
-    "recency_signal": "97 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "recency_signal": "62 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 17,
+    "title": "Zee Business Live | Anil Singhvi | Share Market Live Updates | Stock Market News",
+    "url": "https://www.youtube.com/watch?v=qZd59jb_17o",
+    "thumbnail_url": "https://i.ytimg.com/vi/qZd59jb_17o/hq720.jpg?v=6adeac25&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3f-RMrL6pAORIslTR1J9XM131Jg",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "38 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "38 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 38,
+    "waiting_count": null,
+    "recency_signal": "38 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 19,
+    "title": "Anil Singhvi LIVE: आज कहां करें इन्वेस्ट | Stock Market Update | Business & Finance | Zee Business",
+    "url": "https://www.youtube.com/watch?v=JUdawUJw2Bs",
+    "thumbnail_url": "https://i.ytimg.com/vi/JUdawUJw2Bs/hq720.jpg?v=6adab4c5&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADTtGIPri_BDARPCZEvInjxhfbfA",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "11 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "11 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 11,
+    "waiting_count": null,
+    "recency_signal": "11 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "Zee Business",
     "position": 3,
-    "title": "20th December | Israel Protest: नेतन्याहू समर्थकों का हंगामा, नई सरकार के खिलाफ आगजनी!",
-    "url": "https://www.youtube.com/watch?v=YyLkXzy05So",
-    "thumbnail_url": "https://i.ytimg.com/vi/YyLkXzy05So/hq720.jpg?v=6b27642a&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTVaF2KFF_NVWFZJc9IFGHVkJbsA",
+    "title": "TMC MP Saugata Roy Slams Modi Govt Over Asansol Mine Blast LIVE: 'रेस्क्यू कार्य बेहद सुस्त'",
+    "url": "https://www.youtube.com/watch?v=zOURbiIDRlA",
+    "thumbnail_url": "https://i.ytimg.com/vi/zOURbiIDRlA/hq720.jpg?v=6b27bb64&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCHEj13talg1xWxV6l44izTnGMAIw",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "89 watching"
+      "5 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "89 watching",
+    "viewer_count_text": "5 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
-    "viewer_count": 89,
+    "viewer_count": 5,
     "waiting_count": null,
-    "recency_signal": "89 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "recency_signal": "5 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 1,
-    "title": "Bangladesh Violence: शेख हसीना की वतन वापसी से पहले बांग्लादेश में हड़कंप! | NEWS LIVE",
-    "url": "https://www.youtube.com/watch?v=QFp75aDyVq0",
-    "thumbnail_url": "https://i.ytimg.com/vi/QFp75aDyVq0/hq720.jpg?v=6b2765fc&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC8N30byOrDqcVPFnVkixWBR2XvKA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "17 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "17 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 17,
-    "waiting_count": null,
-    "recency_signal": "17 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 13,
-    "title": "Anil Singhvi LIVE: आज कहां करें इन्वेस्ट | Stock Market Update | Business & Finance | Zee Business",
-    "url": "https://www.youtube.com/watch?v=JUdawUJw2Bs",
-    "thumbnail_url": "https://i.ytimg.com/vi/JUdawUJw2Bs/hq720.jpg?v=6adab4c5&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADTtGIPri_BDARPCZEvInjxhfbfA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "16 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "16 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 16,
-    "waiting_count": null,
-    "recency_signal": "16 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 5,
-    "title": "पुणे: सुनेत्रा पवार ने पुणे रन 2026 को दिखाई हरी झंडी",
-    "url": "https://www.youtube.com/watch?v=XmaaXW1KpD4",
-    "thumbnail_url": "https://i.ytimg.com/vi/XmaaXW1KpD4/hq720.jpg?v=6b274af7&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDSV1o13jtGgJ0BXDWiDxNJ-34-rg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "6 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "6 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 6,
-    "waiting_count": null,
-    "recency_signal": "6 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "Zee Business",
     "position": 7,
-    "title": "वाराणसी: अव्यवस्था, कमल योजना व सोनिया गांधी पर अजय राय",
-    "url": "https://www.youtube.com/watch?v=EGyfUsyiFnk",
-    "thumbnail_url": "https://i.ytimg.com/vi/EGyfUsyiFnk/hq720.jpg?v=6b274a07&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3Fh2QubRu-_CTTMvJkivtk6rkoA",
+    "title": "Farmers Protest in Ludhiana Against India-US Trade Deal LIVE: 'समझौता रद्द करो' के लगे नारे",
+    "url": "https://www.youtube.com/watch?v=D6OQORt1ifc",
+    "thumbnail_url": "https://i.ytimg.com/vi/D6OQORt1ifc/hq720.jpg?v=6b27b9f8&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCJfZc2cz_rBEQtBCHfWy19iEqJ5Q",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "6 watching"
+      "4 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "6 watching",
+    "viewer_count_text": "4 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T05:52:55+00:00",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
-    "viewer_count": 6,
+    "viewer_count": 4,
     "waiting_count": null,
-    "recency_signal": "6 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "recency_signal": "4 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T05:52:55+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 1,
+    "title": "Shashi Tharoor Demands Thorough Probe Into Asansol Mine Blast Deaths LIVE:मजदूरों की सुरक्षा पर सवाल",
+    "url": "https://www.youtube.com/watch?v=f8-54j3UEzA",
+    "thumbnail_url": "https://i.ytimg.com/vi/f8-54j3UEzA/hq720.jpg?v=6b27bc8d&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC01LgS3Ltha5UDbD2priTjeUcLbA",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "2 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "2 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 2,
+    "waiting_count": null,
+    "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 5,
+    "title": "Border Infiltration पर भारत सख्त, पाकिस्तानी उच्चायोग का राजनयिक तलब | NEWS LIVE",
+    "url": "https://www.youtube.com/watch?v=JzP2OWS5ISE",
+    "thumbnail_url": "https://i.ytimg.com/vi/JzP2OWS5ISE/hq720.jpg?v=6b27badb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCB-rSztfU_C5cr6UVzT7gRfD5neA",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "2 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "2 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 2,
+    "waiting_count": null,
+    "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 11,
+    "title": "Amit Shah Ayodhya Visit: 23 दिसंबर को हुतात्मा स्मारक का लोकार्पण, अवध क्षेत्र पर मेगा प्लान LIVE",
+    "url": "https://www.youtube.com/watch?v=TcrCdnIAPRo",
+    "thumbnail_url": "https://i.ytimg.com/vi/TcrCdnIAPRo/hq720.jpg?v=6b27b7e9&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDm1KDWeh0Z4q7KPFJDC6rJcKMMKg",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "2 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "2 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 2,
+    "waiting_count": null,
+    "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 9,
+    "title": "Kumari Selja Slams BJP & AAP Over Law and Order LIVE: कमल किशोर शर्मा हत्याकांड पर बड़ा हमला",
+    "url": "https://www.youtube.com/watch?v=UQV4qGmTmxg",
+    "thumbnail_url": "https://i.ytimg.com/vi/UQV4qGmTmxg/hq720.jpg?v=6b27b8d1&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCdYKfixdYD3JeSuTt7_BJp5odKgw",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "1 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "1 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 1,
+    "waiting_count": null,
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 13,
+    "title": "20th December |Parliament Winter Session: कल से शुरू होगा शीतकालीन सत्र, पेश हो सकते हैं 6 Bills",
+    "url": "https://www.youtube.com/watch?v=YyLkXzy05So",
+    "thumbnail_url": "https://i.ytimg.com/vi/YyLkXzy05So/hq720.jpg?v=6b277b64&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTVaF2KFF_NVWFZJc9IFGHVkJbsA",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "1 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "1 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T11:36:36+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 1,
+    "waiting_count": null,
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T11:36:36+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   }
