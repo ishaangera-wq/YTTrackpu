@@ -1,88 +1,59 @@
 [
   {
     "channel": "CNBC-TV18",
+    "position": 9,
+    "title": "Vatican LIVE: Pope Leo Presides Over Holy Mass at St. Peter's Basilica | Christmas Mass 2026 | N18G",
+    "url": "https://www.youtube.com/watch?v=zL29mx8iI7s",
+    "thumbnail_url": "https://i.ytimg.com/vi/zL29mx8iI7s/hq720.jpg?v=6b0bdf9f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCfSFyskQm0vepCq97H-z5_lcHsBg",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "295 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "295 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
+    "status": "live",
+    "viewer_count": 295,
+    "waiting_count": null,
+    "recency_signal": "295 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "CNBC-TV18",
     "position": 3,
     "title": "🔴Arsenal VS Manchester United LIVE: Premier League Match 2026 | Bruno | Rice | Saka | Rashford |N18G",
     "url": "https://www.youtube.com/watch?v=W6zPO2F_Yv8",
     "thumbnail_url": "https://i.ytimg.com/vi/W6zPO2F_Yv8/hq720.jpg?v=6b27c39a&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA8uGkdx15xUydSlDcYeEeSQqO4RA",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "1.1K watching"
+      "47 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "1.1K watching",
+    "viewer_count_text": "47 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:51+00:00",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 1100,
+    "viewer_count": 47,
     "waiting_count": null,
-    "recency_signal": "1.1K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
+    "recency_signal": "47 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "CNBC-TV18",
-    "position": 11,
-    "title": "Vatican LIVE: Pope Leo Presides Over Holy Mass at St. Peter's Basilica | Christmas Mass 2026 | N18G",
-    "url": "https://www.youtube.com/watch?v=zL29mx8iI7s",
-    "thumbnail_url": "https://i.ytimg.com/vi/zL29mx8iI7s/hq720.jpg?v=6b0bdf9f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCfSFyskQm0vepCq97H-z5_lcHsBg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "1K watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "1K watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:51+00:00",
-    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
-    "status": "live",
-    "viewer_count": 1000,
-    "waiting_count": null,
-    "recency_signal": "1K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "CNBC-TV18",
-    "position": 1,
-    "title": "🔴 Premier League LIVE: Arsenal vs Man United | Emirates Stadium | LIVE SCORE | Bruno | Rice | N18G",
-    "url": "https://www.youtube.com/watch?v=-GZmhwkyTw8",
-    "thumbnail_url": "https://i.ytimg.com/vi/-GZmhwkyTw8/hqdefault.jpg?v=6b27c8e7&sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB5Nj8iSHk7dk9BdXqHTqTE0D64Nw",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "159 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "159 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:51+00:00",
-    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
-    "status": "live",
-    "viewer_count": 159,
-    "waiting_count": null,
-    "recency_signal": "159 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -94,111 +65,111 @@
     "thumbnail_url": "https://i.ytimg.com/vi/IDTxpV9sRDY/hq720.jpg?v=6b27a926&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrxZCur8db19tStNpcIMKCiZkxUA",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "15 watching"
+      "20 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "15 watching",
+    "viewer_count_text": "20 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:51+00:00",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 15,
+    "viewer_count": 20,
     "waiting_count": null,
-    "recency_signal": "15 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
+    "recency_signal": "20 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "CNBC-TV18",
-    "position": 9,
-    "title": "🔴Philippines Senate LIVE: FINAL VERDICT Impeachment Trial of Sara Duterte - DAY 51, Dec 20th | N18G",
-    "url": "https://www.youtube.com/watch?v=s4v14GX8B-4",
-    "thumbnail_url": "https://i.ytimg.com/vi/s4v14GX8B-4/hq720.jpg?v=6b23abbd&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1taLkhWnhH5mr1uyB5N2HAMRTAg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "14 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "14 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:51+00:00",
-    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
-    "status": "live",
-    "viewer_count": 14,
-    "waiting_count": null,
-    "recency_signal": "14 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "CNBC-TV18",
-    "position": 13,
+    "position": 11,
     "title": "CNBC TV18 24x7 LIVE: Stock Market LIVE | Share Markets Updates | Nifty & Sensex | Business News LIVE",
     "url": "https://www.youtube.com/watch?v=1_Ih0JYmkjI",
     "thumbnail_url": "https://i.ytimg.com/vi/1_Ih0JYmkjI/hq720.jpg?v=6b141038&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoq2E2FqirFzieXbH8_6tA0igN4w",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "11 watching"
+      "9 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "11 watching",
+    "viewer_count_text": "9 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:51+00:00",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 11,
+    "viewer_count": 9,
     "waiting_count": null,
-    "recency_signal": "11 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
+    "recency_signal": "9 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "CNBC-TV18",
+    "position": 1,
+    "title": "🔴 Premier League LIVE: Arsenal vs Man United | Emirates Stadium | LIVE SCORE | Bruno | Rice | N18G",
+    "url": "https://www.youtube.com/watch?v=-GZmhwkyTw8",
+    "thumbnail_url": "https://i.ytimg.com/vi/-GZmhwkyTw8/hqdefault.jpg?v=6b27c8e7&sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB5Nj8iSHk7dk9BdXqHTqTE0D64Nw",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "7 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "7 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
+    "status": "live",
+    "viewer_count": 7,
+    "waiting_count": null,
+    "recency_signal": "7 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "CNBC-TV18",
     "position": 7,
-    "title": "Israel Protest LIVE: Netanyahu Supporters Rally Against PM Gadi Eisenkot's Government | N18G",
-    "url": "https://www.youtube.com/watch?v=d-j7eIh9gSg",
-    "thumbnail_url": "https://i.ytimg.com/vi/d-j7eIh9gSg/hq720.jpg?v=6b277f0d&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCB3JfZB6Vhu0E3UdWJL6PIxFyynA",
+    "title": "🔴Philippines Senate LIVE: FINAL VERDICT Impeachment Trial of Sara Duterte - DAY 51, Dec 21st | N18G",
+    "url": "https://www.youtube.com/watch?v=s4v14GX8B-4",
+    "thumbnail_url": "https://i.ytimg.com/vi/s4v14GX8B-4/hq720.jpg?v=6b23abbd&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1taLkhWnhH5mr1uyB5N2HAMRTAg",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "1 watching"
+      "7 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "1 watching",
+    "viewer_count_text": "7 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:51+00:00",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 1,
+    "viewer_count": 7,
     "waiting_count": null,
-    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
+    "recency_signal": "7 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:51+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -210,53 +181,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/B6EWaf2hfMs/hq720.jpg?v=6b27eb49&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1gS8r-diSQ9JleujG_5PVD5Sm3g",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "4 watching"
+      "2 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "4 watching",
+    "viewer_count_text": "2 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
     "source_page": "https://www.youtube.com/@moneycontrol/streams",
     "status": "live",
-    "viewer_count": 4,
+    "viewer_count": 2,
     "waiting_count": null,
-    "recency_signal": "4 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
+    "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 7,
-    "title": "FRANCE PROTEST LIVE: Macron Faces Biggest Revolt Yet! Paris Erupts Ahead of Christmas | Live Updates",
-    "url": "https://www.youtube.com/watch?v=TI03huEF2Yo",
-    "thumbnail_url": "https://i.ytimg.com/vi/TI03huEF2Yo/hq720.jpg?v=6b27a432&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUouPh3FwqXIfkA54cmdiVGXPcsg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "4 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "4 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "live",
-    "viewer_count": 4,
-    "waiting_count": null,
-    "recency_signal": "4 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -276,16 +218,16 @@
     "viewer_count_text": "2 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
     "source_page": "https://www.youtube.com/@moneycontrol/streams",
     "status": "live",
     "viewer_count": 2,
     "waiting_count": null,
     "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -296,81 +238,54 @@
     "url": "https://www.youtube.com/watch?v=8nUFm1-LoUI",
     "thumbnail_url": "https://i.ytimg.com/vi/8nUFm1-LoUI/hq720.jpg?v=6b27bd8c&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBECc8SphwUQqUt_AKtdiUngfwg3Q",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [],
+    "metadata_texts": [
+      "1 watching"
+    ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "1 watching now",
+    "viewer_count_text": "1 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
     "source_page": "https://www.youtube.com/@moneycontrol/streams",
     "status": "live",
     "viewer_count": 1,
     "waiting_count": null,
-    "recency_signal": "1 watching now | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "watch_page",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 3,
-    "title": "'Spike proteins in tumor?': Chilling claim on 'mRNA COVID vaccines causing Cancer' at Senate hearing",
-    "url": "https://www.youtube.com/watch?v=hQEt97Ph0sI",
-    "thumbnail_url": "https://i.ytimg.com/vi/hQEt97Ph0sI/hq720.jpg?v=6b27dc5f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA24AmlSFe2S_gAfLBrZ6PVOpc3Mw",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "68 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "68 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:53+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 68,
-    "waiting_count": null,
-    "recency_signal": "68 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
-    "channel": "The Economic Times",
+    "channel": "Moneycontrol",
     "position": 7,
-    "title": "'COVID vaccine was not a vaccine, it was…': Sen. Johnson exposes 'Fauci cartel' at Allison Inquiry",
-    "url": "https://www.youtube.com/watch?v=o6YUO4tbA5k",
-    "thumbnail_url": "https://i.ytimg.com/vi/o6YUO4tbA5k/hq720.jpg?v=6b16a5cd&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZOCfzS6bU3e781S2obq0e4i3jQQ",
+    "title": "FRANCE PROTEST LIVE: Macron Faces Biggest Revolt Yet! Paris Erupts Ahead of Christmas | Live Updates",
+    "url": "https://www.youtube.com/watch?v=TI03huEF2Yo",
+    "thumbnail_url": "https://i.ytimg.com/vi/TI03huEF2Yo/hq720.jpg?v=6b27a432&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUouPh3FwqXIfkA54cmdiVGXPcsg",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "40 watching"
+      "1 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "40 watching",
+    "viewer_count_text": "1 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:53+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
+    "source_page": "https://www.youtube.com/@moneycontrol/streams",
     "status": "live",
-    "viewer_count": 40,
+    "viewer_count": 1,
     "waiting_count": null,
-    "recency_signal": "40 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -382,24 +297,82 @@
     "thumbnail_url": "https://i.ytimg.com/vi/iL9sDAFGe18/hq720.jpg?v=6b27f87f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqJB7AxEC4SYQcqV99t4TPwCDgAA",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "19 watching"
+      "73 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "19 watching",
+    "viewer_count_text": "73 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:53+00:00",
+    "collected_at_iso": "2026-12-20T20:26:15+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
-    "viewer_count": 19,
+    "viewer_count": 73,
     "waiting_count": null,
-    "recency_signal": "19 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "recency_signal": "73 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:15+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 7,
+    "title": "'COVID vaccine was not a vaccine, it was…': Sen. Johnson exposes 'Fauci cartel' at Allison Inquiry",
+    "url": "https://www.youtube.com/watch?v=o6YUO4tbA5k",
+    "thumbnail_url": "https://i.ytimg.com/vi/o6YUO4tbA5k/hq720.jpg?v=6b16a5cd&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZOCfzS6bU3e781S2obq0e4i3jQQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "31 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "31 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T20:26:15+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 31,
+    "waiting_count": null,
+    "recency_signal": "31 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:15+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:15+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 3,
+    "title": "'Spike proteins in tumor?': Chilling claim on 'mRNA COVID vaccines causing Cancer' at Senate hearing",
+    "url": "https://www.youtube.com/watch?v=hQEt97Ph0sI",
+    "thumbnail_url": "https://i.ytimg.com/vi/hQEt97Ph0sI/hq720.jpg?v=6b27dc5f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA24AmlSFe2S_gAfLBrZ6PVOpc3Mw",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "26 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "26 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T20:26:15+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 26,
+    "waiting_count": null,
+    "recency_signal": "26 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:15+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -411,24 +384,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/5-PkpG0W54I/hq720.jpg?v=6b21a465&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQuuqD4PzeDifyx3SpkoCfWeOnNA",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "12 watching"
+      "9 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "12 watching",
+    "viewer_count_text": "9 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:53+00:00",
+    "collected_at_iso": "2026-12-20T20:26:15+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
-    "viewer_count": 12,
+    "viewer_count": 9,
     "waiting_count": null,
-    "recency_signal": "12 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "recency_signal": "9 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -440,24 +413,53 @@
     "thumbnail_url": "https://i.ytimg.com/vi/KQp-e_XQnDE/hq720.jpg?v=69c6a8cc&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQr6d_KsRb6PCTNa99EA2WD_mBTw",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "61 watching"
+      "66 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "61 watching",
+    "viewer_count_text": "66 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:53+00:00",
+    "collected_at_iso": "2026-12-20T20:26:15+00:00",
     "source_page": "https://www.youtube.com/@YahooFinance/streams",
     "status": "live",
-    "viewer_count": 61,
+    "viewer_count": 66,
     "waiting_count": null,
-    "recency_signal": "61 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "recency_signal": "66 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:15+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 5,
+    "title": "Zee Business Live | Anil Singhvi | Share Market Live Updates | Stock Market News",
+    "url": "https://www.youtube.com/watch?v=qZd59jb_17o",
+    "thumbnail_url": "https://i.ytimg.com/vi/qZd59jb_17o/hq720.jpg?v=6adeac25&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLBXLYicTEq1j2NZUHGIb6pwThut6A",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "11 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "11 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 11,
+    "waiting_count": null,
+    "recency_signal": "11 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -466,226 +468,85 @@
     "position": 1,
     "title": "Zee Business Live | Share Market Live Updates | Stock Market News | Zee Biz",
     "url": "https://www.youtube.com/watch?v=IYDiQn4ASGg",
-    "thumbnail_url": "https://i.ytimg.com/vi/IYDiQn4ASGg/hq720.jpg?v=6b27dca9&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1c_QYMi_qHUgsWm6W4bqG3ZUkJw",
+    "thumbnail_url": "https://i.ytimg.com/vi/IYDiQn4ASGg/hq720.jpg?v=6b27dca9&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLDtR1b2az5Z2mwoa--2IaXTgq1SNw",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "104 watching"
+      "10 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "104 watching",
+    "viewer_count_text": "10 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
-    "viewer_count": 104,
+    "viewer_count": 10,
     "waiting_count": null,
-    "recency_signal": "104 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
+    "recency_signal": "10 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 11,
-    "title": "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz",
-    "url": "https://www.youtube.com/watch?v=VOBXeOc9cJU",
-    "thumbnail_url": "https://i.ytimg.com/vi/VOBXeOc9cJU/hq720.jpg?v=6b2482d5&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDEnpTmm3fQFVCMYh-qN_HWtlr5tg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "34 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "34 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 34,
-    "waiting_count": null,
-    "recency_signal": "34 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 13,
-    "title": "Zee Business Live | Anil Singhvi | Share Market Live Updates | Stock Market News",
-    "url": "https://www.youtube.com/watch?v=qZd59jb_17o",
-    "thumbnail_url": "https://i.ytimg.com/vi/qZd59jb_17o/hq720.jpg?v=6adeac25&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3f-RMrL6pAORIslTR1J9XM131Jg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "30 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "30 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 30,
-    "waiting_count": null,
-    "recency_signal": "30 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 15,
-    "title": "Anil Singhvi LIVE: आज कहां करें इन्वेस्ट | Stock Market Update | Business & Finance | Zee Business",
-    "url": "https://www.youtube.com/watch?v=JUdawUJw2Bs",
-    "thumbnail_url": "https://i.ytimg.com/vi/JUdawUJw2Bs/hq720.jpg?v=6adab4c5&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADTtGIPri_BDARPCZEvInjxhfbfA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "9 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "9 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 9,
-    "waiting_count": null,
-    "recency_signal": "9 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 3,
-    "title": "Charanjit Singh Channi Attacks Bhagwant Mann Over Kamal Kishore Murder LIVE: 'सरकारी साजिश का आरोप'",
-    "url": "https://www.youtube.com/watch?v=ViHrAnE96GM",
-    "thumbnail_url": "https://i.ytimg.com/vi/ViHrAnE96GM/hq720.jpg?v=6b27d0ba&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDRInFaaxdUJQct0_1LOT9mnc-CVw",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "1 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "1 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 1,
-    "waiting_count": null,
-    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 5,
-    "title": "Punjab Election 2027: Congress की 5 बड़ी गारंटियां! महिलाओं को ₹3100, 400 यूनिट बिजली फ्री LIVE",
-    "url": "https://www.youtube.com/watch?v=XiOFYqT_cUI",
-    "thumbnail_url": "https://i.ytimg.com/vi/XiOFYqT_cUI/hq720.jpg?v=6b27cf2d&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDejtPbo26gyDpSiCUcj76Zp1ilyA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "1 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "1 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 1,
-    "waiting_count": null,
-    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "Zee Business",
     "position": 7,
-    "title": "Sonia Gandhi FIR Case: चुनाव आयोग के अफसरों पर भी FIR की मांग! संभल सांसद का बड़ा बयान LIVE",
-    "url": "https://www.youtube.com/watch?v=ouefTLE5Pk4",
-    "thumbnail_url": "https://i.ytimg.com/vi/ouefTLE5Pk4/hq720.jpg?v=6b27c365&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCOdCrhlDUsX2TpWzwNSOOl587vHA",
+    "title": "Anil Singhvi LIVE: आज कहां करें इन्वेस्ट | Stock Market Update | Business & Finance | Zee Business",
+    "url": "https://www.youtube.com/watch?v=JUdawUJw2Bs",
+    "thumbnail_url": "https://i.ytimg.com/vi/JUdawUJw2Bs/hq720.jpg?v=6adab4c5&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLC5XcYqbFBTr4tZ59W2OTsZXcxY9w",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [],
+    "metadata_texts": [
+      "7 watching"
+    ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "1 watching now",
+    "viewer_count_text": "7 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
-    "viewer_count": 1,
+    "viewer_count": 7,
     "waiting_count": null,
-    "recency_signal": "1 watching now | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:53+00:00",
+    "recency_signal": "7 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
-    "viewer_count_source": "watch_page",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "Zee Business",
-    "position": 9,
-    "title": "AAP Slams Rekha Gupta Govt: सौरभ भारद्वाज ने ₹882 करोड़ के वैक्यूम क्लीनर घोटाले का लगाया आरोप LIVE",
-    "url": "https://www.youtube.com/watch?v=oX842y00GTs",
-    "thumbnail_url": "https://i.ytimg.com/vi/oX842y00GTs/hq720.jpg?v=6b27c193&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOuW6jPcDL_IjGQ9C1CEWztHH9Yw",
+    "position": 3,
+    "title": "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz",
+    "url": "https://www.youtube.com/watch?v=VOBXeOc9cJU",
+    "thumbnail_url": "https://i.ytimg.com/vi/VOBXeOc9cJU/hq720.jpg?v=6b2482d5&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLA4Yv817Kb7LfnpFtGPoEb1r86Y6A",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [],
+    "metadata_texts": [
+      "5 watching"
+    ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "1 watching now",
+    "viewer_count_text": "5 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-20T16:46:52+00:00",
+    "collected_at_iso": "2026-12-20T20:26:14+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
-    "viewer_count": 1,
+    "viewer_count": 5,
     "waiting_count": null,
-    "recency_signal": "1 watching now | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-20T16:46:54+00:00",
+    "recency_signal": "5 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "viewer_count_status": "available",
-    "viewer_count_source": "watch_page",
-    "waiting_count_checked_at_iso": "2026-12-20T16:46:52+00:00",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-20T20:26:14+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   }
