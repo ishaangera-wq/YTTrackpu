@@ -1,329 +1,242 @@
 [
   {
     "channel": "CNBC-TV18",
-    "position": 9,
-    "title": "Australia New Year 2027 LIVE: Sydney Harbour NYE LIVE | New Year's Eve Fireworks Celebration | N18G",
-    "url": "https://www.youtube.com/watch?v=AjvbasxxBP4",
-    "thumbnail_url": "https://i.ytimg.com/vi/AjvbasxxBP4/hq720.jpg?v=6b36394e&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAX_ZsjEVJgcxeqe1A260UHtJwrNg",
+    "position": 7,
+    "title": "Dubai New Year 2026 LIVE: Fireworks Display at the Burj Khalifa, The World's Tallest Building | N18G",
+    "url": "https://www.youtube.com/watch?v=75WklKHRYcE",
+    "thumbnail_url": "https://i.ytimg.com/vi/75WklKHRYcE/hq720.jpg?v=6b369e91&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmslpJI-vkNhsuHqHqO6l0t7acQQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "5.6K watching"
+      "15K watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "5.6K watching",
+    "viewer_count_text": "15K watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 5600,
+    "viewer_count": 15000,
     "waiting_count": null,
-    "recency_signal": "5.6K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
+    "recency_signal": "15K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "CNBC-TV18",
-    "position": 11,
-    "title": "New Year Eve LIVE: New Year 2027 Celebrations | NYE Colorful Fireworks From Sydney To New York |N18G",
-    "url": "https://www.youtube.com/watch?v=SvbOkjNK9BU",
-    "thumbnail_url": "https://i.ytimg.com/vi/SvbOkjNK9BU/hq720.jpg?v=6b3640e0&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAmtGfJM4H9ygCkHJvZhXYodQpJAQ",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "4.1K watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "4.1K watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
-    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
-    "status": "live",
-    "viewer_count": 4100,
-    "waiting_count": null,
-    "recency_signal": "4.1K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "CNBC-TV18",
-    "position": 5,
-    "title": "🔴MALAYSIA WELCOMES 2027 LIVE: Kuala Lumpur Fireworks & New Year Countdown | NYE Celebration | N18G",
-    "url": "https://www.youtube.com/watch?v=YjEZHhiALes",
-    "thumbnail_url": "https://i.ytimg.com/vi/YjEZHhiALes/hq720.jpg?v=6b3667ee&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD3J9uKVw4RcsASJfxfMx438oEfxw",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "3.3K watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "3.3K watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
-    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
-    "status": "live",
-    "viewer_count": 3300,
-    "waiting_count": null,
-    "recency_signal": "3.3K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "CNBC-TV18",
     "position": 15,
-    "title": "New Year 2027 LIVE: New Zealand, Australia Welcome New Year 2027 With Spectacular Fireworks | N18G",
-    "url": "https://www.youtube.com/watch?v=s7ALhSSBses",
-    "thumbnail_url": "https://i.ytimg.com/vi/s7ALhSSBses/hq720.jpg?v=6b35f2b6&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAIIwDC9JSH2LbFKp820YF9KecA9Q",
+    "title": "New Year Eve LIVE: New Year 2027 Celebrations | NYE Colorful Fireworks From Sydney To New York |N18G",
+    "url": "https://www.youtube.com/watch?v=SvbOkjNK9BU",
+    "thumbnail_url": "https://i.ytimg.com/vi/SvbOkjNK9BU/hq720.jpg?v=6b3640e0&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAmtGfJM4H9ygCkHJvZhXYodQpJAQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "3.2K watching"
+      "7.3K watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "3.2K watching",
+    "viewer_count_text": "7.3K watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 3200,
+    "viewer_count": 7300,
     "waiting_count": null,
-    "recency_signal": "3.2K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
+    "recency_signal": "7.3K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "CNBC-TV18",
-    "position": 17,
-    "title": "Vatican LIVE: Pope Leo XIV Presides Over New Year Mass at St. Peter's Basilica | New Year 2026 |N18G",
-    "url": "https://www.youtube.com/watch?v=zL29mx8iI7s",
-    "thumbnail_url": "https://i.ytimg.com/vi/zL29mx8iI7s/hq720.jpg?v=6b0bdf9f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCfSFyskQm0vepCq97H-z5_lcHsBg",
+    "position": 5,
+    "title": "New Year Fireworks 2027 LIVE: Dubai, Abu Dhabi, Bahrain, Qatar & Ras al-Khaimah New Year 2027 | N18G",
+    "url": "https://www.youtube.com/watch?v=szeVz1Ncugo",
+    "thumbnail_url": "https://i.ytimg.com/vi/szeVz1Ncugo/hq720.jpg?v=6b369915&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWztSdkb5z1A_VTMb1u3Wp_xyYnQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "3K watching"
+      "2.8K watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "3K watching",
+    "viewer_count_text": "2.8K watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 3000,
+    "viewer_count": 2800,
     "waiting_count": null,
-    "recency_signal": "3K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
+    "recency_signal": "2.8K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "CNBC-TV18",
-    "position": 7,
-    "title": "NEW YEAR In ASIA LIVE: Japan, China, South Korea, Thailand, India, Hong Kong NYE Celebrations | N18G",
-    "url": "https://www.youtube.com/watch?v=h065gkr5AHc",
-    "thumbnail_url": "https://i.ytimg.com/vi/h065gkr5AHc/hq720.jpg?v=6b365dbb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwpIn22qhMr4Zvr1RJ52KrNuSgxA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "2.5K watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "2.5K watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
-    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
-    "status": "live",
-    "viewer_count": 2500,
-    "waiting_count": null,
-    "recency_signal": "2.5K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "CNBC-TV18",
-    "position": 13,
-    "title": "🔴New Zealand New Year 2027 LIVE: Auckland Sky Tower Fireworks | 2027 New Year Celebration | N18G",
-    "url": "https://www.youtube.com/watch?v=LDViCYcddig",
-    "thumbnail_url": "https://i.ytimg.com/vi/LDViCYcddig/hq720.jpg?v=6b3620ad&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHn9qnmEMz5-3MZdDKG0clerVdbg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "521 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "521 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
-    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
-    "status": "live",
-    "viewer_count": 521,
-    "waiting_count": null,
-    "recency_signal": "521 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "CNBC-TV18",
-    "position": 3,
-    "title": "China Celebrates New Year 2027 LIVE: Drummers & Traditional Dance At Juyongguan Great Wall | N18G",
-    "url": "https://www.youtube.com/watch?v=Uzte57j2HiY",
-    "thumbnail_url": "https://i.ytimg.com/vi/Uzte57j2HiY/hq720.jpg?v=6b3654bc&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB333mV-w8CrwFADiLwyZmxb5hNxw",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "173 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "173 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
-    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
-    "status": "live",
-    "viewer_count": 173,
-    "waiting_count": null,
-    "recency_signal": "173 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "CNBC-TV18",
     "position": 19,
+    "title": "Vatican LIVE: Pope Leo XIV Presides Over New Year Mass at St. Peter's Basilica | New Year 2026 |N18G",
+    "url": "https://www.youtube.com/watch?v=zL29mx8iI7s",
+    "thumbnail_url": "https://i.ytimg.com/vi/zL29mx8iI7s/hq720.jpg?v=6b0bdf9f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCfSFyskQm0vepCq97H-z5_lcHsBg",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "2.1K watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "2.1K watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
+    "status": "live",
+    "viewer_count": 2100,
+    "waiting_count": null,
+    "recency_signal": "2.1K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "CNBC-TV18",
+    "position": 13,
+    "title": "Australia New Year 2027 LIVE: Sydney Harbour NYE LIVE | New Year's Eve Fireworks Celebration | N18G",
+    "url": "https://www.youtube.com/watch?v=AjvbasxxBP4",
+    "thumbnail_url": "https://i.ytimg.com/vi/AjvbasxxBP4/hq720.jpg?v=6b36394e&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAX_ZsjEVJgcxeqe1A260UHtJwrNg",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "1.7K watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "1.7K watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
+    "status": "live",
+    "viewer_count": 1700,
+    "waiting_count": null,
+    "recency_signal": "1.7K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "CNBC-TV18",
+    "position": 11,
+    "title": "NEW YEAR In ASIA LIVE: Japan, China, South Korea, Thailand, India, Hong Kong NYE Celebrations | N18G",
+    "url": "https://www.youtube.com/watch?v=h065gkr5AHc",
+    "thumbnail_url": "https://i.ytimg.com/vi/h065gkr5AHc/hq720.jpg?v=6b365dbb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwpIn22qhMr4Zvr1RJ52KrNuSgxA",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "625 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "625 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
+    "status": "live",
+    "viewer_count": 625,
+    "waiting_count": null,
+    "recency_signal": "625 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "CNBC-TV18",
+    "position": 17,
+    "title": "New Year 2027 LIVE: New Zealand, Australia Welcome New Year 2027 With Spectacular Fireworks | N18G",
+    "url": "https://www.youtube.com/watch?v=s7ALhSSBses",
+    "thumbnail_url": "https://i.ytimg.com/vi/s7ALhSSBses/hq720.jpg?v=6b35f2b6&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAIIwDC9JSH2LbFKp820YF9KecA9Q",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "400 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "400 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
+    "status": "live",
+    "viewer_count": 400,
+    "waiting_count": null,
+    "recency_signal": "400 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "CNBC-TV18",
+    "position": 9,
+    "title": "New Year 2027 LIVE: Thailand Rings In The New Year With Dazzling Fireworks Display | Bangkok | N18G",
+    "url": "https://www.youtube.com/watch?v=o-APTkrg00M",
+    "thumbnail_url": "https://i.ytimg.com/vi/o-APTkrg00M/hq720.jpg?v=6b368168&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCweEPxB-OstNPed1wWkPajs_1KdA",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "332 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "332 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
+    "status": "live",
+    "viewer_count": 332,
+    "waiting_count": null,
+    "recency_signal": "332 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "CNBC-TV18",
+    "position": 21,
     "title": "CNBC TV18 24x7 LIVE: Stock Market LIVE | Share Markets Updates | Nifty & Sensex | Business News LIVE",
     "url": "https://www.youtube.com/watch?v=1_Ih0JYmkjI",
     "thumbnail_url": "https://i.ytimg.com/vi/1_Ih0JYmkjI/hq720.jpg?v=6b141038&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoq2E2FqirFzieXbH8_6tA0igN4w",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "57 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "57 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
-    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
-    "status": "live",
-    "viewer_count": 57,
-    "waiting_count": null,
-    "recency_signal": "57 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 7,
-    "title": "New Year 2027 Live:Spectacular Fireworks Light Up New Zealand & Australia |Global Celebrations Begin",
-    "url": "https://www.youtube.com/watch?v=F5UvxzhKv9M",
-    "thumbnail_url": "https://i.ytimg.com/vi/F5UvxzhKv9M/hq720.jpg?v=6b364888&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDIYDh68Effp5Ogm_iHkLiOtdNT9Q",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "85 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "85 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "live",
-    "viewer_count": 85,
-    "waiting_count": null,
-    "recency_signal": "85 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 5,
-    "title": "🔴Sydney Fireworks 2027 LIVE: Australia Welcomes New Year With Spectacular Harbour Celebrations",
-    "url": "https://www.youtube.com/watch?v=rRAcPKyYYDk",
-    "thumbnail_url": "https://i.ytimg.com/vi/rRAcPKyYYDk/hq720.jpg?v=6b364df6&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLARCDPEwy0UP3CdWI2tG5UtNHWRXQ",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "26 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "26 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "live",
-    "viewer_count": 26,
-    "waiting_count": null,
-    "recency_signal": "26 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 1,
-    "title": "CHINA NEW YEAR 2027 LIVE: Inside Beijing’s Spectacular 2027 Countdown From Great Wall | N18G",
-    "url": "https://www.youtube.com/watch?v=auS0c8p0KRQ",
-    "thumbnail_url": "https://i.ytimg.com/vi/auS0c8p0KRQ/hq720.jpg?v=6b367aee&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0eAqIEU1FJ7a_xXGNstMd7ysQ2Q",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
       "15 watching"
@@ -334,141 +247,83 @@
     "viewer_count_text": "15 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
     "viewer_count": 15,
     "waiting_count": null,
     "recency_signal": "15 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Moneycontrol",
+    "position": 9,
+    "title": "CHINA NEW YEAR 2027 LIVE: Inside Beijing’s Spectacular 2027 Countdown From Great Wall | N18G",
+    "url": "https://www.youtube.com/watch?v=auS0c8p0KRQ",
+    "thumbnail_url": "https://i.ytimg.com/vi/auS0c8p0KRQ/hq720.jpg?v=6b367aee&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0eAqIEU1FJ7a_xXGNstMd7ysQ2Q",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "282 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "282 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@moneycontrol/streams",
+    "status": "live",
+    "viewer_count": 282,
+    "waiting_count": null,
+    "recency_signal": "282 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Moneycontrol",
+    "position": 7,
+    "title": "INDIA NEW YEAR 2027 LIVE: Mumbai Marine Drive Countdown & New Delhi Celebrations | Breaking | N18G",
+    "url": "https://www.youtube.com/watch?v=Yve7Vcd40Vg",
+    "thumbnail_url": "https://i.ytimg.com/vi/Yve7Vcd40Vg/hq720.jpg?v=6b3687b6&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACXCjKLhY48JauiJ4LcTBClL6JLQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "30 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "30 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@moneycontrol/streams",
+    "status": "live",
+    "viewer_count": 30,
+    "waiting_count": null,
+    "recency_signal": "30 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "Moneycontrol",
     "position": 3,
-    "title": "🔴New Year 2027 Countdown Live: Sydney's Grand Fireworks Display As Australia Welcomes 2027",
-    "url": "https://www.youtube.com/watch?v=fRgYvgg2tiE",
-    "thumbnail_url": "https://i.ytimg.com/vi/fRgYvgg2tiE/hq720.jpg?v=6b36536b&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTXKQU_H0un_QHaDXb-0Narf9jlg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "5 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "5 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "live",
-    "viewer_count": 5,
-    "waiting_count": null,
-    "recency_signal": "5 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 5,
-    "title": "'It's taxpayers VS fraudsters!': Nick Shirley 'exposes' Walz, Ilhan Omar over MN Somali fraud",
-    "url": "https://www.youtube.com/watch?v=8MbgBMmDNGs",
-    "thumbnail_url": "https://i.ytimg.com/vi/8MbgBMmDNGs/hq720.jpg?v=6b365f88&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZr1PwJktBvhB_Hn0hIOujaHdN-A",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "102 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "102 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:02+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 102,
-    "waiting_count": null,
-    "recency_signal": "102 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 7,
-    "title": "'Mr Chairman, he is insulting us & you are…': Kash Patel vs Dem Senators erupts; Grassley loses cool",
-    "url": "https://www.youtube.com/watch?v=rMNQ-mCT4cc",
-    "thumbnail_url": "https://i.ytimg.com/vi/rMNQ-mCT4cc/hq720.jpg?v=6b365d5e&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB18zFGSAHVkU4-Lgb7L7FDY2FbAA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "44 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "44 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:02+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 44,
-    "waiting_count": null,
-    "recency_signal": "44 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 15,
-    "title": "'COVID vaccine was not a vaccine, it was…': Sen. Johnson exposes 'Fauci cartel' at Allison Inquiry",
-    "url": "https://www.youtube.com/watch?v=2FqO5mbsaTY",
-    "thumbnail_url": "https://i.ytimg.com/vi/2FqO5mbsaTY/hq720.jpg?v=6b3636eb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA4JdqGUmk0YNQcWWJSqEqJbh7hKQ",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "27 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "27 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:02+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 27,
-    "waiting_count": null,
-    "recency_signal": "27 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 3,
-    "title": "'Dark money groups funded $60M…': Soros-linked network in Minnesota 'exposed' at Senate hearing",
-    "url": "https://www.youtube.com/watch?v=U7Hn-j-1nxE",
-    "thumbnail_url": "https://i.ytimg.com/vi/U7Hn-j-1nxE/hq720.jpg?v=6b3670cb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBar7SoxKGaGxUhdbgxIxYiFPfBYQ",
+    "title": "INDIA NEW YEAR 2027 LIVE: New Year's Eve Countdown & Celebrations Across India | Breaking News",
+    "url": "https://www.youtube.com/watch?v=oXEgzlVdYtI",
+    "thumbnail_url": "https://i.ytimg.com/vi/oXEgzlVdYtI/hq720.jpg?v=6b369d66&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBBwiegvUAG_8YYmQx785YTyB95Sg",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
       "16 watching"
@@ -479,314 +334,141 @@
     "viewer_count_text": "16 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:02+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@moneycontrol/streams",
     "status": "live",
     "viewer_count": 16,
     "waiting_count": null,
     "recency_signal": "16 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
-    "channel": "The Economic Times",
-    "position": 13,
-    "title": "‘Spike protein was designed to kill…': McCullough's chilling COVID vax claim stuns Allison Inquiry",
-    "url": "https://www.youtube.com/watch?v=ISReTjuWGv8",
-    "thumbnail_url": "https://i.ytimg.com/vi/ISReTjuWGv8/hq720.jpg?v=6b364687&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBmpKB6lRTHVq5qdPTKkOQigWwuVQ",
+    "channel": "Moneycontrol",
+    "position": 1,
+    "title": "DUBAI NEW YEAR 2027 LIVE: Burj Khalifa New Year's Eve 2027 Fireworks & Cirque du Soleil | N18G",
+    "url": "https://www.youtube.com/watch?v=lu7s8KcClwQ",
+    "thumbnail_url": "https://i.ytimg.com/vi/lu7s8KcClwQ/hq720.jpg?v=6b369b05&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZiRMtFGmspolEQ6bY-psdbbxqog",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "12 watching"
+      "10 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "12 watching",
+    "viewer_count_text": "10 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:02+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@moneycontrol/streams",
     "status": "live",
-    "viewer_count": 12,
+    "viewer_count": 10,
     "waiting_count": null,
-    "recency_signal": "12 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
+    "recency_signal": "10 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Moneycontrol",
+    "position": 5,
+    "title": "VIETNAM NEW YEAR 2027 LIVE: Massive Fireworks & Countdowns Across Hanoi, Saigon & Da Nang | N18G",
+    "url": "https://www.youtube.com/watch?v=xnRl73a7_2U",
+    "thumbnail_url": "https://i.ytimg.com/vi/xnRl73a7_2U/hq720.jpg?v=6b36924d&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAS6CfjQKY4gft3Nz5UX5P-TI5GnQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "10 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "10 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@moneycontrol/streams",
+    "status": "live",
+    "viewer_count": 10,
+    "waiting_count": null,
+    "recency_signal": "10 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "The Economic Times",
     "position": 19,
+    "title": "'COVID vaccine was not a vaccine, it was…': Sen. Johnson exposes 'Fauci cartel' at Allison Inquiry",
+    "url": "https://www.youtube.com/watch?v=2FqO5mbsaTY",
+    "thumbnail_url": "https://i.ytimg.com/vi/2FqO5mbsaTY/hq720.jpg?v=6b3636eb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA4JdqGUmk0YNQcWWJSqEqJbh7hKQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "15 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "15 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 15,
+    "waiting_count": null,
+    "recency_signal": "15 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 9,
+    "title": "'It's taxpayers VS fraudsters!': Nick Shirley 'exposes' Walz, Ilhan Omar over MN Somali fraud",
+    "url": "https://www.youtube.com/watch?v=8MbgBMmDNGs",
+    "thumbnail_url": "https://i.ytimg.com/vi/8MbgBMmDNGs/hq720.jpg?v=6b365f88&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZr1PwJktBvhB_Hn0hIOujaHdN-A",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "14 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "14 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 14,
+    "waiting_count": null,
+    "recency_signal": "14 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 3,
     "title": "‘Ghost daycares in Minnesota’: Nick Shirley, Dexter drop Somali fraud bombshell at House Hearing",
-    "url": "https://www.youtube.com/watch?v=E3_5ZBMo0WE",
-    "thumbnail_url": "https://i.ytimg.com/vi/E3_5ZBMo0WE/hq720.jpg?v=6b350f66&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXSuz2YxvtNg4Kmd6oujkmdvdnMg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "11 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "11 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:02+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 11,
-    "waiting_count": null,
-    "recency_signal": "11 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 11,
-    "title": "'Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim",
-    "url": "https://www.youtube.com/watch?v=ibo7FEUmj3Y",
-    "thumbnail_url": "https://i.ytimg.com/vi/ibo7FEUmj3Y/hq720.jpg?v=6b3651b4&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGsGc1cW_jdrGcdrWgJrbJcoAEYw",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "7 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "7 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:02+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 7,
-    "waiting_count": null,
-    "recency_signal": "7 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 1,
-    "title": "LIVE | ‘Phase 1 of what?’ Trump’s Cuba op. draws heated debate at United Nations with Russia & China",
-    "url": "https://www.youtube.com/watch?v=sCl4TovCrQ4",
-    "thumbnail_url": "https://i.ytimg.com/vi/sCl4TovCrQ4/hq720.jpg?v=6b3675bb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-1oVB8KVEdMtd-9T9T1cjt_1zww",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "4 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "4 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:02+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 4,
-    "waiting_count": null,
-    "recency_signal": "4 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 17,
-    "title": "'Dark money groups funded $60M…': Soros-linked network in Minnesota 'exposed' at Senate hearing",
-    "url": "https://www.youtube.com/watch?v=SAstAwgDORo",
-    "thumbnail_url": "https://i.ytimg.com/vi/SAstAwgDORo/hq720.jpg?v=6b356bb8&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDkOPot5Rc9uTLG5-sCAawe_6MIcg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "3 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "3 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:02+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 3,
-    "waiting_count": null,
-    "recency_signal": "3 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 9,
-    "title": "LIVE | World welcomes 2027 with fireworks and hopes for peace",
-    "url": "https://www.youtube.com/watch?v=QYpZPXxYgGg",
-    "thumbnail_url": "https://i.ytimg.com/vi/QYpZPXxYgGg/hq720.jpg?v=6b3653cc&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC80rUhPuuN5H2wmw0CKuwjm-pM1w",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:02+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": null,
-    "waiting_count": null,
-    "recency_signal": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
-    "viewer_count_status": "fetch_or_page_error",
-    "viewer_count_source": "",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:02+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": "",
-    "viewer_count_error": "HTTPError"
-  },
-  {
-    "channel": "Yahoo Finance",
-    "position": 9,
-    "title": "Yahoo Finance 24/7 Stream: Daily Market Coverage & more",
-    "url": "https://www.youtube.com/watch?v=KQp-e_XQnDE",
-    "thumbnail_url": "https://i.ytimg.com/vi/KQp-e_XQnDE/hq720.jpg?v=69c6a8cc&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQr6d_KsRb6PCTNa99EA2WD_mBTw",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "155 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "155 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:03+00:00",
-    "source_page": "https://www.youtube.com/@YahooFinance/streams",
-    "status": "live",
-    "viewer_count": 155,
-    "waiting_count": null,
-    "recency_signal": "155 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 13,
-    "title": "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz",
-    "url": "https://www.youtube.com/watch?v=d2YW6wxuc_0",
-    "thumbnail_url": "https://i.ytimg.com/vi/d2YW6wxuc_0/hq720.jpg?v=6b35a778&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAN0PrYXrbFCwDEKu9qDLJ6VjsHUw",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "576 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "576 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:00+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 576,
-    "waiting_count": null,
-    "recency_signal": "576 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 15,
-    "title": "Zee Business Live | Anil Singhvi | Share Market Live Updates | Stock Market News",
-    "url": "https://www.youtube.com/watch?v=qZd59jb_17o",
-    "thumbnail_url": "https://i.ytimg.com/vi/qZd59jb_17o/hq720.jpg?v=6adeac25&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3f-RMrL6pAORIslTR1J9XM131Jg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "366 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "366 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:00+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 366,
-    "waiting_count": null,
-    "recency_signal": "366 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 17,
-    "title": "Anil Singhvi LIVE: आज कहां करें इन्वेस्ट | Stock Market Update | Business & Finance | Zee Business",
-    "url": "https://www.youtube.com/watch?v=JUdawUJw2Bs",
-    "thumbnail_url": "https://i.ytimg.com/vi/JUdawUJw2Bs/hq720.jpg?v=6adab4c5&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADTtGIPri_BDARPCZEvInjxhfbfA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "98 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "98 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:00+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 98,
-    "waiting_count": null,
-    "recency_signal": "98 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 1,
-    "title": "LIVE: Mohammed Shami ने शाह विलायत दरगाह पर चढ़ाई चादर, बिच्छू को हाथ पर रखकर किया एक्सपीरियंस",
-    "url": "https://www.youtube.com/watch?v=lXAQCXN9Tdw",
-    "thumbnail_url": "https://i.ytimg.com/vi/lXAQCXN9Tdw/hq720.jpg?v=6b367639&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkNmCDv6KnrYK_lgYIf6vHhwTksw",
+    "url": "https://www.youtube.com/watch?v=wqVhTy6dUF4",
+    "thumbnail_url": "https://i.ytimg.com/vi/wqVhTy6dUF4/hq720.jpg?v=6b367d0b&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8NkA5sXdKF_v6e0y0C_dNbwemkw",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
       "8 watching"
@@ -797,25 +479,371 @@
     "viewer_count_text": "8 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:00+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
     "viewer_count": 8,
     "waiting_count": null,
     "recency_signal": "8 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 17,
+    "title": "‘Spike protein was designed to kill…': McCullough's chilling COVID vax claim stuns Allison Inquiry",
+    "url": "https://www.youtube.com/watch?v=ISReTjuWGv8",
+    "thumbnail_url": "https://i.ytimg.com/vi/ISReTjuWGv8/hq720.jpg?v=6b364687&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBmpKB6lRTHVq5qdPTKkOQigWwuVQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "5 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "5 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 5,
+    "waiting_count": null,
+    "recency_signal": "5 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 11,
+    "title": "'Mr Chairman, he is insulting us & you are…': Kash Patel vs Dem Senators erupts; Grassley loses cool",
+    "url": "https://www.youtube.com/watch?v=rMNQ-mCT4cc",
+    "thumbnail_url": "https://i.ytimg.com/vi/rMNQ-mCT4cc/hq720.jpg?v=6b365d5e&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB18zFGSAHVkU4-Lgb7L7FDY2FbAA",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "4 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "4 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 4,
+    "waiting_count": null,
+    "recency_signal": "4 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 5,
+    "title": "LIVE | ‘Phase 1 of what?’ Trump’s Cuba op. draws heated debate at United Nations with Russia & China",
+    "url": "https://www.youtube.com/watch?v=sCl4TovCrQ4",
+    "thumbnail_url": "https://i.ytimg.com/vi/sCl4TovCrQ4/hq720.jpg?v=6b3675bb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-1oVB8KVEdMtd-9T9T1cjt_1zww",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "3 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "3 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 3,
+    "waiting_count": null,
+    "recency_signal": "3 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 1,
+    "title": "‘I'm not playing games’: Mullin explodes at Democrats over ICE, FAA groundstop in heated hearing",
+    "url": "https://www.youtube.com/watch?v=8SddiodtnIw",
+    "thumbnail_url": "https://i.ytimg.com/vi/8SddiodtnIw/hq720.jpg?v=6b367f0e&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLANVPTYAngmphLoTde2qi17sxBfCQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "1 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "1 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 1,
+    "waiting_count": null,
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 7,
+    "title": "'Dark money groups funded $60M…': Soros-linked network in Minnesota 'exposed' at Senate hearing",
+    "url": "https://www.youtube.com/watch?v=U7Hn-j-1nxE",
+    "thumbnail_url": "https://i.ytimg.com/vi/U7Hn-j-1nxE/hq720.jpg?v=6b3670cb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBar7SoxKGaGxUhdbgxIxYiFPfBYQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "1 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "1 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 1,
+    "waiting_count": null,
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 13,
+    "title": "LIVE | World welcomes 2027 with fireworks and hopes for peace",
+    "url": "https://www.youtube.com/watch?v=QYpZPXxYgGg",
+    "thumbnail_url": "https://i.ytimg.com/vi/QYpZPXxYgGg/hq720.jpg?v=6b3653cc&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC80rUhPuuN5H2wmw0CKuwjm-pM1w",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "1 watching now",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 1,
+    "waiting_count": null,
+    "recency_signal": "1 watching now | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:42+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "watch_page",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 15,
+    "title": "'Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim",
+    "url": "https://www.youtube.com/watch?v=ibo7FEUmj3Y",
+    "thumbnail_url": "https://i.ytimg.com/vi/ibo7FEUmj3Y/hq720.jpg?v=6b3651b4&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGsGc1cW_jdrGcdrWgJrbJcoAEYw",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "1 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "1 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 1,
+    "waiting_count": null,
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Yahoo Finance",
+    "position": 3,
+    "title": "Yahoo Finance 24/7 Stream: Daily Market Coverage & more",
+    "url": "https://www.youtube.com/watch?v=KQp-e_XQnDE",
+    "thumbnail_url": "https://i.ytimg.com/vi/KQp-e_XQnDE/hq720.jpg?v=69c6a8cc&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQr6d_KsRb6PCTNa99EA2WD_mBTw",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "107 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "107 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:42+00:00",
+    "source_page": "https://www.youtube.com/@YahooFinance/streams",
+    "status": "live",
+    "viewer_count": 107,
+    "waiting_count": null,
+    "recency_signal": "107 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:42+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:42+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Yahoo Finance",
+    "position": 1,
+    "title": "Deirdre Bosa Live (4:00–5:00 p.m. ET)",
+    "url": "https://www.youtube.com/watch?v=Yv5MwR3VVuk",
+    "thumbnail_url": "https://i.ytimg.com/vi/Yv5MwR3VVuk/hq720.jpg?v=6b364a5b&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTWmuTtvhOETZl8HjgPq52D_JqCQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "87 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "87 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:42+00:00",
+    "source_page": "https://www.youtube.com/@YahooFinance/streams",
+    "status": "live",
+    "viewer_count": 87,
+    "waiting_count": null,
+    "recency_signal": "87 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:42+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:42+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 3,
+    "title": "Zee Business 24x7 Live | Share Market Live Updates | Stock Market News | Zee Biz",
+    "url": "https://www.youtube.com/watch?v=d2YW6wxuc_0",
+    "thumbnail_url": "https://i.ytimg.com/vi/d2YW6wxuc_0/hq720.jpg?v=6b35a778&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLCWUqumewXDYz41AIltzUQVVG3zng",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "59 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "59 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 59,
+    "waiting_count": null,
+    "recency_signal": "59 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 7,
+    "title": "Anil Singhvi LIVE: आज कहां करें इन्वेस्ट | Stock Market Update | Business & Finance | Zee Business",
+    "url": "https://www.youtube.com/watch?v=JUdawUJw2Bs",
+    "thumbnail_url": "https://i.ytimg.com/vi/JUdawUJw2Bs/hq720.jpg?v=6adab4c5&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLC-xm_CWLGq4Edwo5wVRb6HyLviow",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "22 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "22 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 22,
+    "waiting_count": null,
+    "recency_signal": "22 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "Zee Business",
     "position": 5,
-    "title": "LIVE:UP Cabinet के बड़े फैसले, 2.04 करोड़ परिवारों को मिलेगा Ayushman Bharat का लाभ | Brajesh Pathak",
-    "url": "https://www.youtube.com/watch?v=rbVW84Uc_IQ",
-    "thumbnail_url": "https://i.ytimg.com/vi/rbVW84Uc_IQ/hq720.jpg?v=6b36650f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDkJChjuGptDtSHZIaBoHjknfhDYA",
+    "title": "Zee Business Live | Anil Singhvi | Share Market Live Updates | Stock Market News",
+    "url": "https://www.youtube.com/watch?v=qZd59jb_17o",
+    "thumbnail_url": "https://i.ytimg.com/vi/qZd59jb_17o/hq720.jpg?v=6adeac25&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDdAHY8XcF4xe-EOBGSoMiyzH-crQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "18 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "18 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
+    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
+    "status": "live",
+    "viewer_count": 18,
+    "waiting_count": null,
+    "recency_signal": "18 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "Zee Business",
+    "position": 1,
+    "title": "Zee Business Live | Share Market Live Updates | Stock Market News | Zee Biz",
+    "url": "https://www.youtube.com/watch?v=2rv6UNyJhkg",
+    "thumbnail_url": "https://i.ytimg.com/vi/2rv6UNyJhkg/hq720.jpg?v=6b368338&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLAerS4urVIeIz2Rxqd_oiS7mw_UkQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
       "6 watching"
@@ -826,145 +854,29 @@
     "viewer_count_text": "6 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:00+00:00",
+    "collected_at_iso": "2026-12-31T21:44:41+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
     "viewer_count": 6,
     "waiting_count": null,
     "recency_signal": "6 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 9,
-    "title": "31st December | Stock Market Rally: साल के आखिरी दिन दौड़ा बाजार, Sensex 703 अंक चढ़ा",
-    "url": "https://www.youtube.com/watch?v=Gh_RG-srYSk",
-    "thumbnail_url": "https://i.ytimg.com/vi/Gh_RG-srYSk/hq720.jpg?v=6b363073&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAgQNLrmuAqNYGc1Kqmu08KE1E7PQ",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "5 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "5 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:00+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 5,
-    "waiting_count": null,
-    "recency_signal": "5 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 11,
-    "title": "Prayagraj TGT-PGT Protest: AI से पेपर बनाने का आरोप, अभ्यर्थियों की री-एग्जाम की मांग",
-    "url": "https://www.youtube.com/watch?v=ggYL_Ukttow",
-    "thumbnail_url": "https://i.ytimg.com/vi/ggYL_Ukttow/hq720.jpg?v=6b360b6a&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCm0hc5Os6s2ClDMJm2Wj4wfj93Hg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "5 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "5 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:00+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 5,
-    "waiting_count": null,
-    "recency_signal": "5 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 3,
-    "title": "LIVE: Kanika Kapoor ने बताया, 2027 में कैसा रहेगा Bollywood Music Industry का दौर?",
-    "url": "https://www.youtube.com/watch?v=MMKNfMzZ1H8",
-    "thumbnail_url": "https://i.ytimg.com/vi/MMKNfMzZ1H8/hq720.jpg?v=6b366ab8&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDNQsigtLvr2WXSaEMWaiZBEkijQQ",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "2 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "2 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:00+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 2,
-    "waiting_count": null,
-    "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Zee Business",
-    "position": 7,
-    "title": "LIVE: मसूरी में 2026 का आखिरी सूर्यास्त, पहाड़ों के बीच दिखा साल का खूबसूरत नजारा",
-    "url": "https://www.youtube.com/watch?v=0bLr0fwhD5g",
-    "thumbnail_url": "https://i.ytimg.com/vi/0bLr0fwhD5g/hq720.jpg?v=6b365831&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXbcVU1tRlQ6ToHA8Y_XygN8URaA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "2 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "2 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:00+00:00",
-    "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
-    "status": "live",
-    "viewer_count": 2,
-    "waiting_count": null,
-    "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:00+00:00",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:41+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
   {
     "channel": "CNBC-TV18",
-    "position": 1,
-    "title": "India Celebrates New Year 2027 LIVE: Mumbai, Bangalore, Delhi's Youth On Street To Welcome 2027|N18G",
-    "url": "https://www.youtube.com/watch?v=HLalGkt5CZE",
-    "thumbnail_url": "https://i.ytimg.com/vi/HLalGkt5CZE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB0hYmvm0VTLNUkJoaV1SS4OzefNQ",
+    "position": 3,
+    "title": "🔴London Fireworks 2027: LIVE New Year Countdown in UK | Europe Welcomes New Year 2027 | N18G",
+    "url": "https://www.youtube.com/watch?v=RQsoPhGYvPw",
+    "thumbnail_url": "https://i.ytimg.com/vi/RQsoPhGYvPw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAsXILGyr20hpM7nMsn8ttCGtSPPA",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
     "metadata_texts": [
       "3 waiting",
-      "Scheduled for 12/31/26, 8:30 AM"
+      "Scheduled for 12/31/26, 3:30 PM"
     ],
     "overlay_texts": [
       "Upcoming"
@@ -972,133 +884,47 @@
     "viewer_count_text": "",
     "waiting_count_text": "3 waiting",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:57:59+00:00",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "upcoming",
     "viewer_count": null,
     "waiting_count": 3,
-    "recency_signal": "3 waiting | THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT | Scheduled for 12/31/26, 8:30 AM",
-    "viewer_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
+    "recency_signal": "3 waiting | THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT | Scheduled for 12/31/26, 3:30 PM",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "viewer_count_status": "not_applicable",
     "viewer_count_source": "",
-    "waiting_count_checked_at_iso": "2026-12-31T15:57:59+00:00",
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "waiting_count_status": "available",
     "waiting_count_source": "channel_listing"
   },
   {
-    "channel": "Yahoo Finance",
+    "channel": "CNBC-TV18",
     "position": 1,
-    "title": "Sozzi Unleashed (9:30–10:00 a.m. ET)",
-    "url": "https://www.youtube.com/watch?v=1tFxgZinb9o",
-    "thumbnail_url": "https://i.ytimg.com/vi/1tFxgZinb9o/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD4yU1uE_QivbBp8mybM2sq4zgbeA",
+    "title": "WATCH LIVE: New Year's Eve Times Square Celebration To Ring in 2027 Kicks Off | NYE Ball Drop | N18G",
+    "url": "https://www.youtube.com/watch?v=FMI0DknFrm4",
+    "thumbnail_url": "https://i.ytimg.com/vi/FMI0DknFrm4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB7WkI1BRc8sM8KyQCnjl1pKoFl0w",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
     "metadata_texts": [
-      "Scheduled for 1/4/27, 6:30 AM"
+      "1 waiting",
+      "Scheduled for 12/31/26, 4:30 PM"
     ],
     "overlay_texts": [
       "Upcoming"
     ],
     "viewer_count_text": "",
-    "waiting_count_text": "",
+    "waiting_count_text": "1 waiting",
     "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:03+00:00",
-    "source_page": "https://www.youtube.com/@YahooFinance/streams",
+    "collected_at_iso": "2026-12-31T21:44:40+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "upcoming",
     "viewer_count": null,
-    "waiting_count": null,
-    "recency_signal": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT | Scheduled for 1/4/27, 6:30 AM",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
+    "waiting_count": 1,
+    "recency_signal": "1 waiting | THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT | Scheduled for 12/31/26, 4:30 PM",
+    "viewer_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
     "viewer_count_status": "not_applicable",
     "viewer_count_source": "",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
-    "waiting_count_status": "not_observed",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Yahoo Finance",
-    "position": 3,
-    "title": "The 8:30 (8:30–9:30 a.m. ET)",
-    "url": "https://www.youtube.com/watch?v=3BYVYq7djO0",
-    "thumbnail_url": "https://i.ytimg.com/vi/3BYVYq7djO0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAC37YkD_FyJfLb2WAch7x46ijsPA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
-    "metadata_texts": [
-      "Scheduled for 1/4/27, 5:30 AM"
-    ],
-    "overlay_texts": [
-      "Upcoming"
-    ],
-    "viewer_count_text": "",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:03+00:00",
-    "source_page": "https://www.youtube.com/@YahooFinance/streams",
-    "status": "upcoming",
-    "viewer_count": null,
-    "waiting_count": null,
-    "recency_signal": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT | Scheduled for 1/4/27, 5:30 AM",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
-    "viewer_count_status": "not_applicable",
-    "viewer_count_source": "",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
-    "waiting_count_status": "not_observed",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Yahoo Finance",
-    "position": 5,
-    "title": "Deirdre Bosa Live (4:00–5:00 p.m. ET)",
-    "url": "https://www.youtube.com/watch?v=Yv5MwR3VVuk",
-    "thumbnail_url": "https://i.ytimg.com/vi/Yv5MwR3VVuk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTWmuTtvhOETZl8HjgPq52D_JqCQ",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
-    "metadata_texts": [
-      "Scheduled for 12/31/26, 1:00 PM"
-    ],
-    "overlay_texts": [
-      "Upcoming"
-    ],
-    "viewer_count_text": "",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:03+00:00",
-    "source_page": "https://www.youtube.com/@YahooFinance/streams",
-    "status": "upcoming",
-    "viewer_count": null,
-    "waiting_count": null,
-    "recency_signal": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT | Scheduled for 12/31/26, 1:00 PM",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
-    "viewer_count_status": "not_applicable",
-    "viewer_count_source": "",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
-    "waiting_count_status": "not_observed",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Yahoo Finance",
-    "position": 7,
-    "title": "Market Hang (12:30–1:30 p.m. ET)",
-    "url": "https://www.youtube.com/watch?v=7IdxpL7iXSc",
-    "thumbnail_url": "https://i.ytimg.com/vi/7IdxpL7iXSc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBUlyhv6ZT864kGJigq6beR7eLrlg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
-    "metadata_texts": [
-      "Scheduled for 12/31/26, 9:30 AM"
-    ],
-    "overlay_texts": [
-      "Upcoming"
-    ],
-    "viewer_count_text": "",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2026-12-31T15:58:03+00:00",
-    "source_page": "https://www.youtube.com/@YahooFinance/streams",
-    "status": "upcoming",
-    "viewer_count": null,
-    "waiting_count": null,
-    "recency_signal": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT | Scheduled for 12/31/26, 9:30 AM",
-    "viewer_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
-    "viewer_count_status": "not_applicable",
-    "viewer_count_source": "",
-    "waiting_count_checked_at_iso": "2026-12-31T15:58:03+00:00",
-    "waiting_count_status": "not_observed",
-    "waiting_count_source": ""
+    "waiting_count_checked_at_iso": "2026-12-31T21:44:40+00:00",
+    "waiting_count_status": "available",
+    "waiting_count_source": "channel_listing"
   }
 ]
