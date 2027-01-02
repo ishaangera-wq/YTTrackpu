@@ -7,24 +7,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/zL29mx8iI7s/hq720.jpg?v=6b0bdf9f&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCfSFyskQm0vepCq97H-z5_lcHsBg",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "1.3K watching"
+      "431 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "1.3K watching",
+    "viewer_count_text": "431 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
+    "collected_at_iso": "2027-01-02T00:27:06+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 1300,
+    "viewer_count": 431,
     "waiting_count": null,
-    "recency_signal": "1.3K watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
+    "recency_signal": "431 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -36,24 +36,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/SvbOkjNK9BU/hq720.jpg?v=6b3640e0&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAmtGfJM4H9ygCkHJvZhXYodQpJAQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "329 watching"
+      "190 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "329 watching",
+    "viewer_count_text": "190 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
+    "collected_at_iso": "2027-01-02T00:27:06+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 329,
+    "viewer_count": 190,
     "waiting_count": null,
-    "recency_signal": "329 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
+    "recency_signal": "190 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -65,53 +65,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/ovrAIfWrdXg/hq720.jpg?v=6b37a090&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBvOF0brbCcE5ZfjfBUfBRWgHSauQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "97 watching"
+      "19 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "97 watching",
+    "viewer_count_text": "19 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
+    "collected_at_iso": "2027-01-02T00:27:06+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 97,
+    "viewer_count": 19,
     "waiting_count": null,
-    "recency_signal": "97 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
+    "recency_signal": "19 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "CNBC-TV18",
-    "position": 11,
-    "title": "CNBC TV18 24x7 LIVE: Stock Market LIVE | Share Markets Updates | Nifty & Sensex | Business News LIVE",
-    "url": "https://www.youtube.com/watch?v=1_Ih0JYmkjI",
-    "thumbnail_url": "https://i.ytimg.com/vi/1_Ih0JYmkjI/hq720.jpg?v=6b141038&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoq2E2FqirFzieXbH8_6tA0igN4w",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "24 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "24 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
-    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
-    "status": "live",
-    "viewer_count": 24,
-    "waiting_count": null,
-    "recency_signal": "24 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -123,6 +94,35 @@
     "thumbnail_url": "https://i.ytimg.com/vi/_Qtw2r114tA/hq720.jpg?v=6b37b562&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDDnFrvC6DdlT_TwIZjHip39E85xQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
+      "17 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "17 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2027-01-02T00:27:06+00:00",
+    "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
+    "status": "live",
+    "viewer_count": 17,
+    "waiting_count": null,
+    "recency_signal": "17 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "CNBC-TV18",
+    "position": 11,
+    "title": "CNBC TV18 24x7 LIVE: Stock Market LIVE | Share Markets Updates | Nifty & Sensex | Business News LIVE",
+    "url": "https://www.youtube.com/watch?v=1_Ih0JYmkjI",
+    "thumbnail_url": "https://i.ytimg.com/vi/1_Ih0JYmkjI/hq720.jpg?v=6b141038&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoq2E2FqirFzieXbH8_6tA0igN4w",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
       "13 watching"
     ],
     "overlay_texts": [
@@ -131,16 +131,16 @@
     "viewer_count_text": "13 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
+    "collected_at_iso": "2027-01-02T00:27:06+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
     "viewer_count": 13,
     "waiting_count": null,
     "recency_signal": "13 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -152,254 +152,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/T0mI1TMZzG8/hq720.jpg?v=6b378eed&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD4KR2ZG0GAGtDhsOXtwCVcYiJxmA",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "3 watching"
+      "4 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "3 watching",
+    "viewer_count_text": "4 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
+    "collected_at_iso": "2027-01-02T00:27:06+00:00",
     "source_page": "https://www.youtube.com/@CNBC-TV18/streams",
     "status": "live",
-    "viewer_count": 3,
+    "viewer_count": 4,
     "waiting_count": null,
-    "recency_signal": "3 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
+    "recency_signal": "4 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 3,
-    "title": "🔴London New Year Parade Live: Thousands Celebrate 2027 With Grand Street Performances",
-    "url": "https://www.youtube.com/watch?v=667CQdMK8kI",
-    "thumbnail_url": "https://i.ytimg.com/vi/667CQdMK8kI/hq720.jpg?v=6b37b89a&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCjAdodmszHPWwBlJyrXqDXnCVoQA",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "17 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "17 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "live",
-    "viewer_count": 17,
-    "waiting_count": null,
-    "recency_signal": "17 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 5,
-    "title": "🔴London Parade Live 2027: Thousands Celebrate New Year With Colourful Floats & Performances",
-    "url": "https://www.youtube.com/watch?v=36tgFvlyWlk",
-    "thumbnail_url": "https://i.ytimg.com/vi/36tgFvlyWlk/hq720.jpg?v=6b37b5f4&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCx4-wcOz16AcCJKDwwZdKcQvkMDw",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "11 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "11 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "live",
-    "viewer_count": 11,
-    "waiting_count": null,
-    "recency_signal": "11 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 13,
-    "title": "CHINA NEW YEAR 2027 LIVE: Inside Beijing’s Spectacular 2027 Countdown From Great Wall | N18G",
-    "url": "https://www.youtube.com/watch?v=auS0c8p0KRQ",
-    "thumbnail_url": "https://i.ytimg.com/vi/auS0c8p0KRQ/hq720.jpg?v=6b367aee&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0eAqIEU1FJ7a_xXGNstMd7ysQ2Q",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "10 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "10 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "live",
-    "viewer_count": 10,
-    "waiting_count": null,
-    "recency_signal": "10 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 7,
-    "title": "LONDON NEW YEAR'S DAY PARADE 2027 LIVE: Spectacular Celebrations in Central London | n18g",
-    "url": "https://www.youtube.com/watch?v=AVLAAz6b7wc",
-    "thumbnail_url": "https://i.ytimg.com/vi/AVLAAz6b7wc/hq720.jpg?v=6b37a952&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAK-5GNtevGAeEgsVofimBTGwWwZg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "6 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "6 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "live",
-    "viewer_count": 6,
-    "waiting_count": null,
-    "recency_signal": "6 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 9,
-    "title": "POPE LEO XIV LIVE: VATICAN New Year Mass & Angelus | 60th World Day of Peace 2027 | Breaking News",
-    "url": "https://www.youtube.com/watch?v=0OuS2UnP2BA",
-    "thumbnail_url": "https://i.ytimg.com/vi/0OuS2UnP2BA/hq720.jpg?v=6b37a0eb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGdK9jXsHYJtce-wEl5Gz4HDWNXg",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "2 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "2 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "live",
-    "viewer_count": 2,
-    "waiting_count": null,
-    "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 11,
-    "title": "LIVE: New York Rings in 2027 with traditional New Year's eve Times Square Ball Drop | USA | America",
-    "url": "https://www.youtube.com/watch?v=Ad0HQCfO6uU",
-    "thumbnail_url": "https://i.ytimg.com/vi/Ad0HQCfO6uU/hq720.jpg?v=6b3727e6&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCtFsZukQlLDjiu0uAsgRqYa0eTXQ",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "1 watching now",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "live",
-    "viewer_count": 1,
-    "waiting_count": null,
-    "recency_signal": "1 watching now | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:28+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "watch_page",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 3,
-    "title": "‘Spike protein was designed to kill…': McCullough's chilling COVID vax claim stuns Allison Inquiry",
-    "url": "https://www.youtube.com/watch?v=sYIqWR3yaE8",
-    "thumbnail_url": "https://i.ytimg.com/vi/sYIqWR3yaE8/hq720.jpg?v=6b37b3d1&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxYk680OPuM-CcRoVilbiFGNCNCQ",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "77 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "77 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 77,
-    "waiting_count": null,
-    "recency_signal": "77 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 1,
-    "title": "'Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim",
-    "url": "https://www.youtube.com/watch?v=F4uk2vZiTR0",
-    "thumbnail_url": "https://i.ytimg.com/vi/F4uk2vZiTR0/hq720.jpg?v=6b37d3dd&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmEgCTXzHJMp9h3DLe2qiwFcwiFQ",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [
-      "40 watching"
-    ],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "40 watching",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 40,
-    "waiting_count": null,
-    "recency_signal": "40 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:06+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -411,24 +181,82 @@
     "thumbnail_url": "https://i.ytimg.com/vi/2FqO5mbsaTY/hq720.jpg?v=6b3636eb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA4JdqGUmk0YNQcWWJSqEqJbh7hKQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "22 watching"
+      "15 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "22 watching",
+    "viewer_count_text": "15 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
-    "viewer_count": 22,
+    "viewer_count": 15,
     "waiting_count": null,
-    "recency_signal": "22 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "recency_signal": "15 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 1,
+    "title": "'Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim",
+    "url": "https://www.youtube.com/watch?v=F4uk2vZiTR0",
+    "thumbnail_url": "https://i.ytimg.com/vi/F4uk2vZiTR0/hq720.jpg?v=6b37d3dd&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmEgCTXzHJMp9h3DLe2qiwFcwiFQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "12 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "12 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 12,
+    "waiting_count": null,
+    "recency_signal": "12 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 3,
+    "title": "‘Spike protein was designed to kill…': McCullough's chilling COVID vax claim stuns Allison Inquiry",
+    "url": "https://www.youtube.com/watch?v=sYIqWR3yaE8",
+    "thumbnail_url": "https://i.ytimg.com/vi/sYIqWR3yaE8/hq720.jpg?v=6b37b3d1&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxYk680OPuM-CcRoVilbiFGNCNCQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "10 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "10 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 10,
+    "waiting_count": null,
+    "recency_signal": "10 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -440,24 +268,53 @@
     "thumbnail_url": "https://i.ytimg.com/vi/wqVhTy6dUF4/hq720.jpg?v=6b367d0b&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8NkA5sXdKF_v6e0y0C_dNbwemkw",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "9 watching"
+      "2 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "9 watching",
+    "viewer_count_text": "2 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
-    "viewer_count": 9,
+    "viewer_count": 2,
     "waiting_count": null,
-    "recency_signal": "9 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 9,
+    "title": "LIVE | ‘Phase 1 of what?’ Trump’s Cuba op. draws heated debate at United Nations with Russia & China",
+    "url": "https://www.youtube.com/watch?v=sCl4TovCrQ4",
+    "thumbnail_url": "https://i.ytimg.com/vi/sCl4TovCrQ4/hq720.jpg?v=6b3675bb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-1oVB8KVEdMtd-9T9T1cjt_1zww",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [
+      "1 watching"
+    ],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "1 watching",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": 1,
+    "waiting_count": null,
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
+    "viewer_count_status": "available",
+    "viewer_count_source": "channel_listing",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -469,24 +326,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/U7Hn-j-1nxE/hq720.jpg?v=6b3670cb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBar7SoxKGaGxUhdbgxIxYiFPfBYQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "4 watching"
+      "1 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "4 watching",
+    "viewer_count_text": "1 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
-    "viewer_count": 4,
+    "viewer_count": 1,
     "waiting_count": null,
-    "recency_signal": "4 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -498,78 +355,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/8MbgBMmDNGs/hq720.jpg?v=6b365f88&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZr1PwJktBvhB_Hn0hIOujaHdN-A",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "4 watching"
+      "1 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "4 watching",
+    "viewer_count_text": "1 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
-    "viewer_count": 4,
+    "viewer_count": 1,
     "waiting_count": null,
-    "recency_signal": "4 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 5,
-    "title": "‘I'm not playing games’: Mullin explodes at Democrats over ICE, FAA groundstop in heated hearing",
-    "url": "https://www.youtube.com/watch?v=8SddiodtnIw",
-    "thumbnail_url": "https://i.ytimg.com/vi/8SddiodtnIw/hq720.jpg?v=6b367f0e&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLANVPTYAngmphLoTde2qi17sxBfCQ",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "1 watching now",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 1,
-    "waiting_count": null,
-    "recency_signal": "1 watching now | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:28+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "watch_page",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
-    "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "The Economic Times",
-    "position": 9,
-    "title": "LIVE | ‘Phase 1 of what?’ Trump’s Cuba op. draws heated debate at United Nations with Russia & China",
-    "url": "https://www.youtube.com/watch?v=sCl4TovCrQ4",
-    "thumbnail_url": "https://i.ytimg.com/vi/sCl4TovCrQ4/hq720.jpg?v=6b3675bb&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-1oVB8KVEdMtd-9T9T1cjt_1zww",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "metadata_texts": [],
-    "overlay_texts": [
-      "LIVE"
-    ],
-    "viewer_count_text": "1 watching now",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
-    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
-    "status": "live",
-    "viewer_count": 1,
-    "waiting_count": null,
-    "recency_signal": "1 watching now | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:29+00:00",
-    "viewer_count_status": "available",
-    "viewer_count_source": "watch_page",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -589,16 +392,16 @@
     "viewer_count_text": "1 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
     "viewer_count": 1,
     "waiting_count": null,
     "recency_signal": "1 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -616,18 +419,46 @@
     "viewer_count_text": "1 watching now",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
     "status": "live",
     "viewer_count": 1,
     "waiting_count": null,
     "recency_signal": "1 watching now | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:30+00:00",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:16+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "watch_page",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
+  },
+  {
+    "channel": "The Economic Times",
+    "position": 5,
+    "title": "‘I'm not playing games’: Mullin explodes at Democrats over ICE, FAA groundstop in heated hearing",
+    "url": "https://www.youtube.com/watch?v=8SddiodtnIw",
+    "thumbnail_url": "https://i.ytimg.com/vi/8SddiodtnIw/hq720.jpg?v=6b367f0e&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLANVPTYAngmphLoTde2qi17sxBfCQ",
+    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "metadata_texts": [],
+    "overlay_texts": [
+      "LIVE"
+    ],
+    "viewer_count_text": "",
+    "waiting_count_text": "",
+    "scheduled_at_text": "",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
+    "source_page": "https://www.youtube.com/@TheEconomicTimes/streams",
+    "status": "live",
+    "viewer_count": null,
+    "waiting_count": null,
+    "recency_signal": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
+    "viewer_count_status": "fetch_or_page_error",
+    "viewer_count_source": "",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
+    "waiting_count_status": "not_applicable",
+    "waiting_count_source": "",
+    "viewer_count_error": "ValueError"
   },
   {
     "channel": "Yahoo Finance",
@@ -637,24 +468,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/KQp-e_XQnDE/hq720.jpg?v=69c6a8cc&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQr6d_KsRb6PCTNa99EA2WD_mBTw",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "80 watching"
+      "70 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "80 watching",
+    "viewer_count_text": "70 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:28+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@YahooFinance/streams",
     "status": "live",
-    "viewer_count": 80,
+    "viewer_count": 70,
     "waiting_count": null,
-    "recency_signal": "80 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:28+00:00",
+    "recency_signal": "70 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:28+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -666,24 +497,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/bYLwPLE4omo/hq720.jpg?v=6b370510&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAEl7OtBzrLhHSWW-KtUS368LCK9A",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "128 watching"
+      "51 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "128 watching",
+    "viewer_count_text": "51 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
-    "viewer_count": 128,
+    "viewer_count": 51,
     "waiting_count": null,
-    "recency_signal": "128 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "recency_signal": "51 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -695,24 +526,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/qZd59jb_17o/hq720.jpg?v=6adeac25&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3f-RMrL6pAORIslTR1J9XM131Jg",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "33 watching"
+      "21 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "33 watching",
+    "viewer_count_text": "21 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
-    "viewer_count": 33,
+    "viewer_count": 21,
     "waiting_count": null,
-    "recency_signal": "33 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "recency_signal": "21 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -724,24 +555,24 @@
     "thumbnail_url": "https://i.ytimg.com/vi/JUdawUJw2Bs/hq720.jpg?v=6adab4c5&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADTtGIPri_BDARPCZEvInjxhfbfA",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "18 watching"
+      "11 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "18 watching",
+    "viewer_count_text": "11 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
-    "viewer_count": 18,
+    "viewer_count": 11,
     "waiting_count": null,
-    "recency_signal": "18 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "recency_signal": "11 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
     "waiting_count_source": ""
   },
@@ -753,54 +584,25 @@
     "thumbnail_url": "https://i.ytimg.com/vi/mn6XN3KHMFs/hq720.jpg?v=6b37d4d4&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1G1xWYVibSJ1RpkwPUhS7qpXadQ",
     "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
     "metadata_texts": [
-      "16 watching"
+      "2 watching"
     ],
     "overlay_texts": [
       "LIVE"
     ],
-    "viewer_count_text": "16 watching",
+    "viewer_count_text": "2 watching",
     "waiting_count_text": "",
     "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:27+00:00",
+    "collected_at_iso": "2027-01-02T00:27:15+00:00",
     "source_page": "https://www.youtube.com/@ZeeBusiness/streams",
     "status": "live",
-    "viewer_count": 16,
+    "viewer_count": 2,
     "waiting_count": null,
-    "recency_signal": "16 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "recency_signal": "2 watching | THUMBNAIL_OVERLAY_BADGE_STYLE_LIVE",
+    "viewer_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "viewer_count_status": "available",
     "viewer_count_source": "channel_listing",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:27+00:00",
+    "waiting_count_checked_at_iso": "2027-01-02T00:27:15+00:00",
     "waiting_count_status": "not_applicable",
-    "waiting_count_source": ""
-  },
-  {
-    "channel": "Moneycontrol",
-    "position": 1,
-    "title": "Israel: Anti-Government Demonstrations Erupt As Protesters Take To Streets",
-    "url": "https://www.youtube.com/watch?v=bhQmU9mm0a8",
-    "thumbnail_url": "https://i.ytimg.com/vi/bhQmU9mm0a8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCv3gzssAyOTfeQpujI--_M8TWv7w",
-    "badge_text": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
-    "metadata_texts": [
-      "Scheduled for 1/2/27, 9:30 AM"
-    ],
-    "overlay_texts": [
-      "Upcoming"
-    ],
-    "viewer_count_text": "",
-    "waiting_count_text": "",
-    "scheduled_at_text": "",
-    "collected_at_iso": "2027-01-01T18:42:26+00:00",
-    "source_page": "https://www.youtube.com/@moneycontrol/streams",
-    "status": "upcoming",
-    "viewer_count": null,
-    "waiting_count": null,
-    "recency_signal": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT | Scheduled for 1/2/27, 9:30 AM",
-    "viewer_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "viewer_count_status": "not_applicable",
-    "viewer_count_source": "",
-    "waiting_count_checked_at_iso": "2027-01-01T18:42:26+00:00",
-    "waiting_count_status": "not_observed",
     "waiting_count_source": ""
   }
 ]
